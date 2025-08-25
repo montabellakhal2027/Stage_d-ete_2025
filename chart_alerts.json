@@ -1,0 +1,71 @@
+{
+  "type": "bar",
+  "data": {
+    "labels": [
+      "1A",
+      "2A",
+      "3A"
+    ],
+    "datasets": [
+      {
+        "label": "Vert",
+        "data": [
+          26,
+          21,
+          17
+        ],
+        "backgroundColor": "#4BC0C0",
+        "borderColor": "#3DA8A8",
+        "borderWidth": 1
+      },
+      {
+        "label": "Orange",
+        "data": [
+          19,
+          12,
+          5
+        ],
+        "backgroundColor": "#FFCE56",
+        "borderColor": "#E0B44B",
+        "borderWidth": 1
+      },
+      {
+        "label": "Rouge",
+        "data": [
+          22,
+          34,
+          45
+        ],
+        "backgroundColor": "#FF6384",
+        "borderColor": "#E05570",
+        "borderWidth": 1
+      }
+    ]
+  },
+  "options": {
+    "scales": {
+      "y": {
+        "beginAtZero": true,
+        "title": {
+          "display": true,
+          "text": "Number of Students"
+        }
+      },
+      "x": {
+        "title": {
+          "display": true,
+          "text": "Academic Year"
+        }
+      }
+    },
+    "plugins": {
+      "title": {
+        "display": true,
+        "text": "Alert Distribution by Academic Year"
+      },
+      "legend": {
+        "display": true
+      }
+    }
+  }
+}
